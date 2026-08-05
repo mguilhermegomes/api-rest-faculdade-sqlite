@@ -308,6 +308,4 @@ Consulte o arquivo **LICENSE** para mais informações.
 
 Se este projeto contribuiu para o seu aprendizado ou serviu como referência, considere deixar uma estrela no GitHub.
 
-**Boas práticas constroem bons softwares. Bons softwares constroem grandes desenvolvedores. 🚀**
-
 </div>
