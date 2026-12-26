@@ -1,4 +1,4 @@
-# 🎓 API de Gestão Acadêmica
+# 🎓 Sistema Acadêmico — API RESTful de Gestão Escolar
 
 <div align="center">
 
@@ -11,7 +11,7 @@
 
 ## 📖 Sobre o Projeto
 
-A **API de Gestão Acadêmica** é uma API REST desenvolvida com **Node.js**, **Express.js**, **Sequelize** e **SQLite**, simulando o funcionamento de um sistema acadêmico.
+**API RESTful** desenvolvida com **Node.js**, **Express.js**, **Sequelize** e **SQLite**, simulando o funcionamento de um sistema acadêmico.
 
 O projeto utiliza a arquitetura MVC em conjunto com uma camada de Services para separar responsabilidades entre rotas, regras de negócio e acesso aos dados.
 
